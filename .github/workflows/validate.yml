@@ -1,0 +1,24 @@
+name: Validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate skill frontmatter and secret hygiene
+        run: |
+          test -f README.md
+          test -f skills/hiqa/SKILL.md
+          grep -q '^name: hiqa$' skills/hiqa/SKILL.md
+          grep -q '^description: ' skills/hiqa/SKILL.md
+          grep -Eq '^  version: "[0-9]+\.[0-9]+\.[0-9]+"$' skills/hiqa/SKILL.md
+          ! grep -nE 'hiqa_agt_[A-Za-z0-9_-]{12,}' README.md skills/hiqa/SKILL.md
