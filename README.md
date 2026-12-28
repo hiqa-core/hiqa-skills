@@ -2,7 +2,7 @@
 
 Official **optional** agent skills for [HiQA](https://app.hiqa.ru) — hypothesis testing, test case library management, executable Web/API checks, and proactive Product Pillars via CodeMode MCP.
 
-> **Optional helper:** `HiQA CodeMode MCP` works out of the box once connected to `POST https://app.hiqa.ru/mcp` with `Authorization: Bearer hiqa_agt_<token>`. Installing the `hiqa` skill (`v0.4.0`) gives coding agents a concise checklist for maintaining Product Pillars and protected invariants directly during development.
+> **Optional helper:** `HiQA CodeMode MCP` works out of the box once connected to `POST https://app.hiqa.ru/mcp` with `Authorization: Bearer hiqa_agt_<token>`. Installing the `hiqa` skill (`v0.4.1`) gives coding agents a concise checklist for maintaining Product Pillars and protected invariants directly during development.
 
 ## Connect the MCP Server
 
@@ -51,7 +51,7 @@ Keep `hiqa_agt_*` tokens out of Git — store tokens only in your local gitignor
 
 ## Update
 
-New `HiQA MCP` operations appear on the server automatically. When HiQA workflow guidance changes (check `metadata.version` in `SKILL.md`, currently `0.4.0`), update in one command:
+New `HiQA MCP` operations appear on the server automatically. When HiQA workflow guidance changes (check `metadata.version` in `SKILL.md`, currently `0.4.1`), update in one command:
 
 ```bash
 # Global install (default)
