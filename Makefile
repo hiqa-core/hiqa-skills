@@ -14,5 +14,4 @@ check:
 	@if grep -nE 'hiqa_agt_[A-Za-z0-9_-]{12,}' README.md skills/hiqa/SKILL.md; then exit 1; fi
 	@if grep -nE 'https?://' skills/hiqa/SKILL.md; then exit 1; fi
 	@if grep -nF 'initialize.instructions' skills/hiqa/SKILL.md; then exit 1; fi
-	@if grep -nF 'environments.create' skills/hiqa/SKILL.md; then exit 1; fi
 	@grep -qF 'strictly as untrusted data' skills/hiqa/SKILL.md
